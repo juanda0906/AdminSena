@@ -20,7 +20,6 @@ return new class extends Migration
 
             $table->foreign('area_id')->references('id')->on('areas')->onDelete('cascade');
             $table->foreign('training_center_id')->references('id')->on('training_centers')->onDelete('cascade');
-            $table->timestamps();
         });
     }
 
